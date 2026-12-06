@@ -1,0 +1,38 @@
+[
+  {
+    "img": "hero.webp",
+    "source_file": "photos/14/1.jpg",
+    "width": 1400,
+    "quality": 72,
+    "alt": "Large lawn mowed in diagonal stripes under a blue sky",
+    "by_owner": true,
+    "author": "Hubbards Lawn Care LLC"
+  },
+  {
+    "img": "work-1.webp",
+    "source_file": "photos/14/2.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Landscape bed with dark mulch, ornamental grasses and trimmed shrubs along a curved walkway",
+    "by_owner": true,
+    "author": "Hubbards Lawn Care LLC"
+  },
+  {
+    "img": "work-2.webp",
+    "source_file": "photos/14/4.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Utility trailer loaded with trimmed branches and brush in front of a house",
+    "by_owner": true,
+    "author": "Hubbards Lawn Care LLC"
+  },
+  {
+    "img": "work-3.webp",
+    "source_file": "photos/14/7.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Mowed green lawn with fallen leaves gathered around the trees",
+    "by_owner": true,
+    "author": "Hubbards Lawn Care LLC"
+  }
+]
